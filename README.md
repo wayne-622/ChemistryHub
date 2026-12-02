@@ -1,18 +1,40 @@
-# Chemistry Hub - Version 11.4.3
+# Chemistry Hub - Version 11.5.2
 
 一个在浏览器里查化学方程式的网站：输入反应物与产物，立刻得到配平后的方程式、氧化还原分析和相关物质资料。
 
 - 即日起，为防止逆向，Chemistry Hub 不再向 GitHub 上传 dist 目录，仅上传必要的更新日志
 
 - 在线地址：https://demo.chemistryformulahub.cn/
-- 当前发布版本：**v11.4.3**
+- 当前发布版本：**v11.5.2**
 
 ## 更新日志
 
-每次更新须同步补记变更；正式发布时，将「未发布」条目归入对应版本。
+每次更新同步源码与 `chemequations-modern/dist` 发行版，并按版本记录变更。
 
 <details open>
-<summary><strong>v11.4.3</strong>（当前版本）</summary>
+<summary><strong>v11.5.2</strong>（当前版本）</summary>
+
+- 首页搜索提示旁新增「元素周期表」按钮。首页默认不展开整张表，点击后在站内打开，保留当前主题和原有元素链接。
+
+</details>
+
+<details>
+<summary><strong>v11.5.1</strong></summary>
+
+- 周期表入口移至首页；旧周期表链接会跳转到新入口，带 `element` 的链接保留元素参数。直接访问周期表不播放首页开场动画。
+- 首页、高级搜索和收藏页的外观菜单新增「主题设置」入口。
+
+</details>
+
+<details>
+<summary><strong>v11.5.0</strong></summary>
+
+- **新增元素周期表**：从菜单浏览 118 种元素。每个元素都有独立详情链接，可查看基本信息、代表同位素、电子层分布及基态轨道排布；支持窄屏浏览和站点主题色。
+
+</details>
+
+<details>
+<summary><strong>v11.4.3</strong></summary>
 
 - **调整动画**：优化了部分动画
 - **改善键盘操作**：搜索补全提供展开和选中状态，高级搜索增删条件后把焦点移到对应控件。
